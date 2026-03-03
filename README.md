@@ -3,7 +3,7 @@
 
 ---
 
-### ✦ Galería de Personajes
+###Galería de Personajes
 
 **Personaje 01**
 
